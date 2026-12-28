@@ -1,6 +1,6 @@
 // Casual-save deterrent, loaded on every page: blocks the right-click menu
 // and dragging on images and video. Only deters casual saving.
-// Exemptions by gallery (the data-gallery value on for-fun.qmd):
+// Exemptions by gallery (the data-gallery value on leisure.qmd):
 //   photography  menu and drag both allowed
 //   flight-sim   browser menu allowed (reload, inspect, ...), drag blocked
 {

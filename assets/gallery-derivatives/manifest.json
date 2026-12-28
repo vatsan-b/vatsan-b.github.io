@@ -1,8 +1,8 @@
 {
   "galleries": {
     "flight-sim": [
-      {"caption": "Top-down ATC radar view of an airport with parallel runways, with ASA427 (737 MAX 8) and DAL3342 (A319) tagged", "slug": "screenshot-2026-07-13-043136", "width": 876, "height": 488, "thumbs": [400, 800, 876], "mediums": []},
-      {"caption": "Tower view of the KPDX terminal apron, with UAL1656 (777-200ER) and ASA20 (737-800) tagged", "slug": "kpdx-tower-cab", "width": 1018, "height": 913, "thumbs": [400, 800, 1018], "mediums": []},
+      {"caption": "ASDE-X ground radar view of KPDX during a VATSIM event, with ASA908 (737 MAX 8) and UAL202 (737-800) among the tagged aircraft", "slug": "kpdx-asde-x", "width": 1048, "height": 960, "thumbs": [], "mediums": []},
+      {"caption": "Tower view of the KPDX terminal apron, with UAL1656 (777-200ER) and ASA20 (737-800) tagged", "slug": "kpdx-tower-cab", "width": 1018, "height": 913, "thumbs": [], "mediums": []},
       {"caption": "Stars-and-stripes winglet over a sunlit, snow-covered peak at cruise", "slug": "screenshot-2026-01-17-161641", "width": 1920, "height": 1080, "thumbs": [400, 800, 1200], "mediums": [1200]},
       {"caption": "737 MAX 8 flight deck at twilight cruise, with a thin orange horizon over dark clouds", "slug": "737max8", "width": 1843, "height": 1080, "thumbs": [400, 800, 1200], "mediums": [1200]},
       {"caption": "A350 flight deck at night, with city lights below", "slug": "a350-night", "width": 1920, "height": 1080, "thumbs": [400, 800, 1200], "mediums": [1200]},

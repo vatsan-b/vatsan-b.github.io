@@ -1,9 +1,11 @@
 Torque Responsive Metamaterials Enable High Payload Soft Robot Arms\
 [Good, I., Balaji, S., Oh, D., Thomas, S., Lipton, J. I.]{.publication-authors}\
+[2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) • Pages 3978–3985]{.publication-venue}\
 [[IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11776386){target="_blank" rel="noopener"} • [arXiv preprint](https://arxiv.org/abs/2501.09819){target="_blank" rel="noopener"}]{style="color: gray;"}
 
 Comparing Tactile Visualizations in a Visually-Constrained Environment to Support Human-Supervised Robot Grasp\
 [Pfeiffer, M. A., Whittaker, F., Puente, K., Balaji, S., Davidson, J. R., Wilson, C. G.]{.publication-authors}\
+[2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC) • Pages 3083–3090]{.publication-venue}\
 [[IEEE Xplore](https://ieeexplore.ieee.org/document/11788207){target="_blank" rel="noopener"}]{style="color: gray;"}
 
 Torsion Resistant Strain Limiting Layers Enable High Grip Strength of Electrically-Driven Handed Shearing Auxetic Grippers\

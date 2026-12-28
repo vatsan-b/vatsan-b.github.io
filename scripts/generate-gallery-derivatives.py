@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build the Leisure page (for-fun.qmd) gallery images and their manifest.
+"""Build the Leisure page (leisure.qmd) gallery images and their manifest.
 
 Reads scripts/gallery-content.json (hand-edited: source file and caption per
-image, in display order) and writes, per image, into
+image, in display order; "lossless": true for text-heavy screenshots, which are served
+at original size everywhere, with no thumbnails) and writes, per image, into
 assets/gallery-derivatives/<gallery>/<slug>/:
   thumb-<w>.avif, thumb-<w>.webp   grid thumbnails (400/800/1200 px wide)
   medium-<w>.webp                  lightbox sizes (1200/1920 px wide)
@@ -115,8 +116,9 @@ def build_image(gallery, slug, entry, force):
     full_w, full_h = round(img.width * scale), round(img.height * scale)
 
     # A thumbnail is never wider than the source; stop at the first one that reaches it.
+    # "lossless" images get no thumbnails: the grid shows the original-size file too.
     thumbs = []
-    for w in THUMB_WIDTHS:
+    for w in [] if entry.get("lossless") else THUMB_WIDTHS:
         thumbs.append(min(w, img.width))
         if w >= img.width:
             break
@@ -126,7 +128,9 @@ def build_image(gallery, slug, entry, force):
         return (width, round(img.height * (width / img.width)))
 
     # (file name, pixel size, Pillow format, encoder options)
-    outputs = [(f"full-{full_w}.webp", (full_w, full_h), "WEBP", FULL_WEBP)]
+    # "lossless": lossy WebP halves colour resolution, which smears thin coloured text.
+    full_options = {"lossless": True, "method": 6} if entry.get("lossless") else FULL_WEBP
+    outputs = [(f"full-{full_w}.webp", (full_w, full_h), "WEBP", full_options)]
     for w in thumbs:
         outputs.append((f"thumb-{w}.avif", size_for(w), "AVIF", AVIF))
         outputs.append((f"thumb-{w}.webp", size_for(w), "WEBP", WEBP))

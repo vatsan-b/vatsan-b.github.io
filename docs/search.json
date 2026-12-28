@@ -1,38 +1,38 @@
 [
   {
-    "objectID": "for-fun.html",
-    "href": "for-fun.html",
+    "objectID": "leisure.html",
+    "href": "leisure.html",
     "title": "Srivatsan Balaji",
     "section": "",
-    "text": "I am a virtual Seattle ARTCC controller, and a part of a wonderful community of virtual pilots and controllers on the VATSIM network. Air traffic controlling is a fun and challenging hobby that keeps me on my toes, and I also fly (virtually)."
+    "text": "I am a virtual Seattle ARTCC air traffic controller, and a part of a wonderful community of virtual pilots and controllers on the VATSIM network. Air traffic controlling is a fun and challenging hobby that keeps me on my toes, and I also fly (virtually)."
   },
   {
-    "objectID": "for-fun.html#flight-simulation",
-    "href": "for-fun.html#flight-simulation",
+    "objectID": "leisure.html#flight-simulation",
+    "href": "leisure.html#flight-simulation",
     "title": "Srivatsan Balaji",
     "section": "",
-    "text": "I am a virtual Seattle ARTCC controller, and a part of a wonderful community of virtual pilots and controllers on the VATSIM network. Air traffic controlling is a fun and challenging hobby that keeps me on my toes, and I also fly (virtually)."
+    "text": "I am a virtual Seattle ARTCC air traffic controller, and a part of a wonderful community of virtual pilots and controllers on the VATSIM network. Air traffic controlling is a fun and challenging hobby that keeps me on my toes, and I also fly (virtually)."
   },
   {
-    "objectID": "for-fun.html#photography",
-    "href": "for-fun.html#photography",
+    "objectID": "leisure.html#photography",
+    "href": "leisure.html#photography",
     "title": "Srivatsan Balaji",
     "section": "Photography",
-    "text": "Photography\nI mostly shoot landscapes and cityscapes. A selection is below; more lives on my Unsplash profile."
+    "text": "Photography\nI mostly shoot landscapes and cityscapes. A selection is below, and more lives on my Unsplash profile."
   },
   {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "For the full list of publications, visit my google scholar page.\n\nTorque Responsive Metamaterials Enable High Payload Soft Robot Arms\nGood, I., Balaji, S., Oh, D., Thomas, S., Lipton, J. I.\nIEEE Xplore • arXiv preprint\nComparing Tactile Visualizations in a Visually-Constrained Environment to Support Human-Supervised Robot Grasp\nPfeiffer, M. A., Whittaker, F., Puente, K., Balaji, S., Davidson, J. R., Wilson, C. G.\nIEEE Xplore\nTorsion Resistant Strain Limiting Layers Enable High Grip Strength of Electrically-Driven Handed Shearing Auxetic Grippers\nGood, I.*, Balaji, S.*, Miske, J. N., Lipton, J. I. • *Co-first Authors\n2026 IEEE 9th International Conference on Soft Robotics (RoboSoft) • Pages 686–693\nIEEE Xplore • arXiv preprint\nA Sensorized Blackberry Proxy for Learning Soft Fruit Harvesting\nVanAtter, C., Balaji, S., Davidson, J. R.\n2026 IEEE 9th International Conference on Soft Robotics (RoboSoft) • Pages 932–937\nIEEE Xplore\nFlexible Barometric Tactile Sensors for Robotic Grasping Applications\nShaevitz, A., Balaji, S., Johnston, M. L., Davidson, J. R.\n2025 IEEE SENSORS • Pages 1–4\nIEEE Xplore\nEnhancing the Performance of Pneu-Net Actuators Using a Torsion Resistant Strain Limiting Layer\nGood, I., Balaji, S., Lipton, J. I.\n2024 IEEE 7th International Conference on Soft Robotics (RoboSoft) • Pages 235–242\nIEEE Xplore • arXiv preprint"
+    "text": "For the full list of publications, visit the google scholar page.\n\nTorque Responsive Metamaterials Enable High Payload Soft Robot Arms\nGood, I., Balaji, S., Oh, D., Thomas, S., Lipton, J. I.\n2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) • Pages 3978–3985\nIEEE Xplore • arXiv preprint\nComparing Tactile Visualizations in a Visually-Constrained Environment to Support Human-Supervised Robot Grasp\nPfeiffer, M. A., Whittaker, F., Puente, K., Balaji, S., Davidson, J. R., Wilson, C. G.\n2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC) • Pages 3083–3090\nIEEE Xplore\nTorsion Resistant Strain Limiting Layers Enable High Grip Strength of Electrically-Driven Handed Shearing Auxetic Grippers\nGood, I.*, Balaji, S.*, Miske, J. N., Lipton, J. I. • *Co-first Authors\n2026 IEEE 9th International Conference on Soft Robotics (RoboSoft) • Pages 686–693\nIEEE Xplore • arXiv preprint\nA Sensorized Blackberry Proxy for Learning Soft Fruit Harvesting\nVanAtter, C., Balaji, S., Davidson, J. R.\n2026 IEEE 9th International Conference on Soft Robotics (RoboSoft) • Pages 932–937\nIEEE Xplore\nFlexible Barometric Tactile Sensors for Robotic Grasping Applications\nShaevitz, A., Balaji, S., Johnston, M. L., Davidson, J. R.\n2025 IEEE SENSORS • Pages 1–4\nIEEE Xplore\nEnhancing the Performance of Pneu-Net Actuators Using a Torsion Resistant Strain Limiting Layer\nGood, I., Balaji, S., Lipton, J. I.\n2024 IEEE 7th International Conference on Soft Robotics (RoboSoft) • Pages 235–242\nIEEE Xplore • arXiv preprint"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "Srivatsan Balaji",
     "section": "",
-    "text": "Srivatsan Balaji\nResearch & Development Intern/Contributor\nNimble Surgical\nInterests: Soft and Materials Robotics\n  View CV\n\n\nI am contributing to the development of metamaterial-based tip-transforming catheters at Nimble Surgical. Previously, I was a Faculty Research Assistant in the Intelligent Machines and Materials Lab, part of the Collaborative Robotics and Intelligent Systems (CoRIS) Institute at Oregon State University. I developed hardware for integrating flexible sensors for augmenting human-supervised underwater grasping. Prior to this, I built and characterized electrically-driven soft grippers and a robot arm, and improved the performance of Pneu-Net actuators.\nMy work sits at the intersection of mechanical engineering, robotics, materials, and computation to some extent. I design the system, fabricate it, characterize it, then feed what I learned back into the design.\nOutside of work, I am a virtual pilot and hobbyist photographer.\nRead more about my work on the research page."
+    "text": "Srivatsan Balaji\nResearch & Development Intern/Contributor\nNimble Surgical\nInterests: Soft and Materials Robotics\n  View CV\n\n\nI am contributing to the development of metamaterial-based tip-transforming catheters at Nimble Surgical. Previously, I was a Faculty Research Assistant in the Intelligent Machines and Materials Lab, part of the Collaborative Robotics and Intelligent Systems (CoRIS) Institute at Oregon State University. I developed hardware for integrating flexible sensors for augmenting human-supervised underwater grasping. Prior to this, I built and characterized electrically-driven soft grippers and a robot arm, and improved the performance of Pneu-Net actuators.\nMy work sits at the intersection of mechanical engineering, robotics, materials, and computation to some extent. I design the system, fabricate it, characterize it, then feed what I learned back into the design.\nOutside of work, I am a virtual air traffic controller and hobbyist photographer.\nRead more about my work on the research page."
   },
   {
     "objectID": "index.html",

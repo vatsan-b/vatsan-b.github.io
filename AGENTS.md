@@ -34,7 +34,7 @@ built with Quarto 1.10.18.
 | `research.qmd` | Six projects with figure or video, funding note and links. Right-hand TOC with short labels from `{toc-text="..."}`, applied by the script at the bottom. Ends with a "Publications →" link. |
 | `publications.qmd` | Includes the generated `publications-parsed.qmd` (see Scripts). Flat list, newest first. |
 | `mentoring.qmd` | "Mentorship": intro and mentee list (names use `.mentee-name`, weight 500). |
-| `for-fun.qmd` | "Leisure" (`pagetitle`; the visible title is empty): flight-sim and photography galleries, right-hand TOC. |
+| `leisure.qmd` | "Leisure" (`pagetitle`; the visible title is empty): flight-sim and photography galleries, right-hand TOC. |
 
 ## Styles
 
@@ -44,7 +44,7 @@ built with Quarto 1.10.18.
   overrides it. Quarto puts `quarto-dark` or `quarto-light` on `<body>`.
 - `styles.css` holds every shared rule. Colours are variables at its top: `:root` is dark,
   `:root:has(body.quarto-light)` overrides for light. Main ones: `--page-bg` (r, g, b of page
-  and navbar: dark `31, 31, 35`, light `240, 238, 230`), `--accent` (`#FDD26E` / `#D73F09`),
+  and navbar: dark `18, 19, 20`, light `240, 238, 230`), `--accent` (`#FDD26E` / `#D73F09`),
   `--text-dark`, `--text-caption`, `--glow` and `--glow-peak` (home glow colour and strength),
   `--frame-shadow`, the search panel colours and `--gallery-bg`. Add colours as variables
   there, never as hex in a page, or they will not switch with the theme.
@@ -78,15 +78,17 @@ Newsreader file is preloaded from `_quarto.yml`. No request goes to Google Fonts
 - `scripts/generate-gallery-derivatives.py` writes, per image, into
   `assets/gallery-derivatives/<gallery>/<slug>/`: `thumb-<w>.avif` and `.webp` (400/800/1200,
   never wider than the source), `medium-<w>.webp` (1200/1920, only below the full size) and
-  `full-<w>.webp` (long edge at most 2560). All carry no metadata. It also writes
+  `full-<w>.webp` (long edge at most 2560). Entries with `"lossless": true` (text screenshots)
+  get only a lossless `full-<w>.webp`, used by both grid and lightbox. All carry no metadata. It also writes
   `manifest.json`, one image per line: `{caption, slug, width, height, thumbs, mediums}`.
   The manifest names no source file, so original file names and `sources/` stay unpublished.
   Flags: none = build what is missing (needs Pillow with AVIF), `--force` = re-encode all,
   `--captions-only` = copy captions into the manifest, matched by order and slug (no Pillow).
   Files the manifest no longer lists are deleted.
 - The Windows Python has Pillow without AVIF: it can rerun the generator when no new AVIF
-  is needed. A new image needs a Pillow with AVIF; ask before installing one.
-- `for-fun.qmd` loads the gallery CSS through its `css:` front matter and, through
+  is needed. A new image needs AVIF thumbnails (unless lossless): pre-encode them with WSL
+  `ffmpeg`, or ask before installing a Pillow with AVIF.
+- `leisure.qmd` loads the gallery CSS through its `css:` front matter and, through
   `include-in-header`, preloads the manifest and loads fjGallery, the PhotoSwipe lightbox and
   `assets/gallery/gallery.js` (an ES module). `gallery.js` fetches the manifest once, builds
   the tile URLs from the file-name pattern, lays tiles out with fjGallery and wires PhotoSwipe.

@@ -1,4 +1,4 @@
-/* Leisure page galleries (for-fun.qmd).
+/* Leisure page galleries (leisure.qmd).
  *
  * Every element with data-gallery="<name>" becomes a justified grid of the
  * images listed under that name in the manifest, which
@@ -77,8 +77,8 @@ const tileMarkup = (gallery, item, rowHeight, showCaptions) => {
   const sizes = sizesFor(item, rowHeight);
   const avif = attrs({ type: "image/avif", srcset: thumbSrcset("avif"), sizes });
   const img = attrs({
-    src: `${dir}/thumb-${middleThumb}.webp`,
-    srcset: thumbSrcset("webp"),
+    src: middleThumb ? `${dir}/thumb-${middleThumb}.webp` : full, // no thumbs: original size
+    srcset: middleThumb ? thumbSrcset("webp") : null,
     sizes,
     width: item.width, // fjGallery reads these for the aspect ratio before the image loads
     height: item.height,
@@ -86,7 +86,7 @@ const tileMarkup = (gallery, item, rowHeight, showCaptions) => {
     loading: "lazy",
     decoding: "async",
   });
-  return `<a${link}><picture><source${avif}><img${img}></picture>${ZOOM_ICON}</a>`;
+  return `<a${link}><picture>${middleThumb ? `<source${avif}>` : ""}<img${img}></picture>${ZOOM_ICON}</a>`;
 };
 
 // Adds the caption bar to the lightbox; the text comes from the clicked

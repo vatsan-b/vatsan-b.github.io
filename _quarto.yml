@@ -17,7 +17,7 @@ project:
     - research.qmd
     - publications.qmd
     - mentoring.qmd
-    - for-fun.qmd
+    - leisure.qmd
 
 website:
   title: "Srivatsan Balaji"
@@ -33,7 +33,7 @@ website:
         text: Publications
       - href: mentoring.qmd
         text: Mentorship
-      - href: for-fun.qmd
+      - href: leisure.qmd
         text: Leisure
       # Icon links: inline SVGs from Font Awesome Free 6.7.2 (CC BY 4.0, licence in
       # assets/vendor/fontawesome-icons/). Email opens Gmail's compose window,

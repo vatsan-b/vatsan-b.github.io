@@ -212,6 +212,7 @@ body.quarto-light .navbar-nav .nav-link.active:hover { color: var(--accent) !imp
   font-size: 0.90rem;
 }
 
+.publication-venue,
 .publication-authors {
   font-weight: 300;
 }
