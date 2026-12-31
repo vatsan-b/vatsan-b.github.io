@@ -102,7 +102,7 @@ body.quarto-light .home-stage::after { mix-blend-mode: normal; opacity: 0.04; }
   <div class="home-hero__text">
     <div class="home-headline" role="heading" aria-level="1">Building adaptive hardware that helps robots work reliably in the complex real world.</div>
     <p>I aim to build hardware that lets robots do more than their current physical limits allow.
-    I have improved soft pneumatic network actuators, built metamaterial-based soft grippers and robot arms, integrated flexible electronics and developed platforms for underwater grasping and robot harvesting.
+    I have improved soft pneumatic network actuators, built metamaterial-based soft grippers and robot arms, integrated flexible electronics and developed platforms for underwater grasping and robotic harvesting.
     I’m interested in hardware that can adapt, survive real-world chaos, and give the software and controls more margin to work with.</p>
 
     <p>My work has been applied to medical devices, underwater and agricultural robots, and high-payload soft robotic systems.</p>
